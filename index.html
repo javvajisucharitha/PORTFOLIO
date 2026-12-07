@@ -4,792 +4,449 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta name="description" content="Javvaji Sucharitha - HR Recruiter and Java Full Stack Developer. Explore my experience, skills, education and projects.">
   <title>Javvaji Sucharitha | Portfolio</title>
 
-  <meta name="description" content="Javvaji Sucharitha - HR Recruiter and Java Full Stack Developer. Explore my experience, skills, education and projects.">
-
-  <style>
-    :root {
-      --bg: #0f172a;
-      --card: #111827;
-      --muted: #94a3b8;
-      --text: #e5e7eb;
-      --accent: #22d3ee;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 80px;
-    }
-
-    body {
-      margin: 0;
-      font-family: system-ui, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .container {
-      max-width: 1000px;
-      margin: auto;
-      padding: 24px;
-    }
-
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      padding: 12px 0;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: #0f172a;
-    }
-
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    nav a {
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .hero {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 24px;
-      padding: 56px 0 24px;
-    }
-
-    .hero h1 {
-      font-size: clamp(28px, 6vw, 44px);
-      margin: 0;
-    }
-
-    .muted {
-      color: var(--muted);
-    }
-
-    .btn {
-      display: inline-block;
-      margin: 8px 8px 8px 0;
-      padding: 10px 16px;
-      border-radius: 10px;
-      border: 1px solid #1f2937;
-      background: #0b1220;
-      transition: 0.3s;
-    }
-
-    .btn:hover {
-      background: #164e63;
-      text-decoration: none;
-    }
-
-    section {
-      margin: 56px 0;
-    }
-
-    h2 {
-      margin-bottom: 20px;
-      color: var(--accent);
-    }
-
-    .grid {
-      display: grid;
-      gap: 16px;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid #1f2937;
-      border-radius: 16px;
-      padding: 20px;
-      margin-bottom: 14px;
-      transition: 0.3s;
-    }
-
-    .card:hover {
-      border-color: var(--accent);
-      transform: translateY(-3px);
-    }
-
-    .card h3 {
-      margin-top: 0;
-    }
-
-    .card ul {
-      padding-left: 20px;
-    }
-
-    .card li {
-      margin-bottom: 8px;
-    }
-
-    .tag {
-      font-size: 12px;
-      padding: 6px 10px;
-      background: #0b1220;
-      border: 1px solid #1f2937;
-      border-radius: 999px;
-      margin: 4px;
-      display: inline-block;
-    }
-
-    .profile-img {
-      width: 180px;
-      height: 180px;
-      border-radius: 50%;
-      border: 3px solid var(--accent);
-      object-fit: cover;
-    }
-
-    footer {
-      margin: 48px 0 24px;
-      font-size: 14px;
-      color: var(--muted);
-      text-align: center;
-    }
-
-    @media (max-width: 700px) {
-      header {
-        position: static;
-        align-items: flex-start;
-      }
-
-      nav {
-        gap: 10px;
-      }
-
-      .hero {
-        text-align: center;
-        justify-content: center;
-      }
-
-      .hero-content {
-        min-width: 100%;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
+  <div class="container">
 
-<div class="container">
+    <!-- HEADER -->
+    <header>
+      <strong>Javvaji Sucharitha</strong>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#training">Training</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#activities">Activities</a>
+        <a href="#languages">Languages</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
 
-  <!-- HEADER -->
-  <header>
-    <strong>Javvaji Sucharitha</strong>
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero">
+        <div class="hero-content" style="flex: 1; min-width: 260px;">
+          <h1>Hi, I'm Javvaji Sucharitha</h1>
 
-    <nav>
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#training">Training</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main>
-
-    <!-- HERO SECTION -->
-    <section class="hero">
-
-      <div class="hero-content" style="flex:1; min-width:260px;">
-
-        <h1>Hi, I'm Javvaji Sucharitha</h1>
-
-        <p class="muted">
-          HR Recruiter | MBA HR Graduate |
-          Java Full Stack Developer
-        </p>
-
-        <p class="muted">
-          Passionate about Human Resources, Recruitment
-          and Software Development.
-        </p>
-
-        <a class="btn"
-           href="mailto:sucharithajavvaji@gmail.com">
-          Email Me
-        </a>
-
-        <a class="btn"
-           href="https://www.linkedin.com/in/javvaji-sucharitha-4576a6310"
-           target="_blank" rel="noopener noreferrer">
-          LinkedIn
-        </a>
-
-        <a class="btn"
-           href="https://github.com/javvajisucharitha"
-           target="_blank" rel="noopener noreferrer">
-          GitHub
-        </a>
-
-        <a class="btn" href="#contact">
-          Hire Me
-        </a>
-
-      </div>
-
-      <div style="flex:0 0 200px; text-align:center;">
-
-        <img
-          src="./assets/IMG_20240203_170823_812.jpg"
-          alt="Javvaji Sucharitha"
-          class="profile-img"
-        >
-
-      </div>
-
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-    <section id="about">
-
-      <h2>Career Objective</h2>
-
-      <p>
-        MBA graduate in Human Resource Management with a B.Sc
-        in Mathematics, Physics and Computer Science.
-        Experienced in HR recruitment activities, candidate
-        sourcing, resume screening, interview coordination
-        and onboarding support. Also completed Java Full Stack
-        Development training from Codegnan with knowledge of
-        Java, SQL, Spring Boot and web development fundamentals.
-        Seeking opportunities in HR Recruitment, HR Operations,
-        Java Development or Associate Software Engineering
-        where I can apply my skills and grow professionally.
-      </p>
-
-    </section>
-
-
-    <!-- WORK EXPERIENCE -->
-    <section id="experience">
-
-      <h2>Work Experience</h2>
-
-
-       <!-- EXPERIENCE 1 -->
-      <div class="card">
-
-        <h3>HR Recruitment Intern</h3>
-
-        <p class="muted">
-          Se7en Tech IT Solutions, Hyderabad
-        </p>
-
-        <p class="muted">
-          Internship
-        </p>
-
-        <ul>
-
-          <li>
-            Sourced candidates through LinkedIn and online
-            recruitment platforms based on job requirements.
-          </li>
-
-          <li>
-            Screened resumes, shortlisted candidates and
-            communicated recruitment updates.
-          </li>
-
-          <li>
-            Coordinated interview schedules and followed
-            up with candidates.
-          </li>
-
-          <li>
-            Maintained recruitment records and candidate
-            information.
-          </li>
-
-        </ul>
-
-        <div>
-          <span class="tag">HR Recruitment</span>
-          <span class="tag">Resume Screening</span>
-          <span class="tag">Candidate Sourcing</span>
-          <span class="tag">Interview Coordination</span>
-        </div>
-
-
-      
-      <!-- EXPERIENCE 2 -->
-      <div class="card">
-
-        <h3>HR Recruiter</h3>
-
-        <p class="muted">
-          Arise Software Solution, Hyderabad
-        </p>
-
-        <p class="muted">
-          July 2026 – Present
-        </p>
-
-        <ul>
-
-          <li>
-            Manage recruitment activities for multiple
-            roles and hiring requirements.
-          </li>
-
-          <li>
-            Source and screen candidates through LinkedIn,
-            job portals and other recruitment channels.
-          </li>
-
-          <li>
-            Communicate role details, eligibility, salary,
-            location, interview schedules and process updates.
-          </li>
-
-          <li>
-            Coordinate interviews, follow up with candidates
-            and track applications, selections and joining status.
-          </li>
-
-          <li>
-            Maintain candidate databases and recruitment
-            trackers using Microsoft Excel.
-          </li>
-
-          <li>
-            Support onboarding, document collection and
-            verification, and preparation of offer letters,
-            call letters and interview documents.
-          </li>
-
-        </ul>
-
-        <div>
-          <span class="tag">HR Recruitment</span>
-          <span class="tag">Talent Acquisition</span>
-          <span class="tag">Candidate Sourcing</span>
-          <span class="tag">Resume Screening</span>
-          <span class="tag">LinkedIn</span>
-          <span class="tag">MS Excel</span>
-          <span class="tag">Onboarding</span>
-        </div>
-
-    
-
-    </section>
-
-
-    <!-- PROJECTS -->
-    <section id="projects">
-
-      <h2>Projects</h2>
-
-      <div class="grid">
-
-        <!-- PROJECT 1 -->
-        <div class="card">
-
-          <h3>Student Management System</h3>
+          <p class="muted" aria-label="HR Recruiter, MBA HR Graduate, Java Full Stack Developer">
+            <span id="typing-text">HR Recruiter</span><span class="typing-cursor" aria-hidden="true"></span>
+          </p>
 
           <p class="muted">
-            Developed a Java-based Student Management System
-            to organize and manage student information.
-            This project demonstrates backend application
-            development and database integration.
+            Passionate about Human Resources, Recruitment and Software Development.
           </p>
 
-          <div>
-            <span class="tag">Java 17</span>
-            <span class="tag">Spring Boot</span>
-            <span class="tag">Spring Data JPA</span>
-            <span class="tag">Hibernate</span>
-            <span class="tag">MySQL</span>
-            <span class="tag">Maven</span>
-          </div>
+          <a class="btn" href="mailto:sucharithajavvaji@gmail.com">Email Me</a>
 
-          <p>
-            <a href="https://github.com/javvajisucharitha/StudentMgmt"
-               target="_blank" rel="noopener noreferrer">
-              View Code
-            </a>
-          </p>
+          <a class="btn"
+             href="https://www.linkedin.com/in/javvaji-sucharitha-4576a6310"
+             target="_blank" rel="noopener noreferrer">LinkedIn</a>
 
+          <a class="btn"
+             href="https://github.com/javvajisucharitha"
+             target="_blank" rel="noopener noreferrer">GitHub</a>
+
+          <a class="btn" href="#contact">Hire Me</a>
         </div>
 
-
-        <!-- PROJECT 2 -->
-        <div class="card">
-
-          <h3>Paytm Clone</h3>
-
-          <p class="muted">
-            A payment gateway UI clone inspired by Paytm.
-            Features include homepage, recharge and payment
-            interface modules, and responsive design.
-          </p>
-
-          <div>
-            <span class="tag">HTML</span>
-            <span class="tag">CSS</span>
-          </div>
-
-          <p>
-            <a href="https://lnkd.in/eGnJFDPn"
-               target="_blank" rel="noopener noreferrer">
-              View Code
-            </a>
-            ·
-            <a href="https://lnkd.in/euZJwh49"
-               target="_blank" rel="noopener noreferrer">
-              Live Demo
-            </a>
-          </p>
-
+        <div style="flex: 0 0 200px; text-align: center;">
+          <img
+            src="./assets/IMG_20240203_170823_812.jpg"
+            alt="Javvaji Sucharitha"
+            class="profile-img">
         </div>
+      </section>
 
-
-        <!-- PROJECT 3 -->
-        <div class="card">
-
-          <h3>PickedFresh Clone</h3>
-
-          <p class="muted">
-            A responsive e-commerce web application inspired
-            by PickedFresh. Includes a homepage, product
-            listings and shopping cart layout.
-          </p>
-
-          <div>
-            <span class="tag">HTML</span>
-            <span class="tag">CSS</span>
-          </div>
-
-          <p>
-            <a href="https://lnkd.in/e_kV-yTs"
-               target="_blank" rel="noopener noreferrer">
-              Live Demo
-            </a>
-            ·
-            <a href="https://github.com/javvajisucharitha/Flipkart-Clone"
-               target="_blank" rel="noopener noreferrer">
-              View Code
-            </a>
-          </p>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- TECHNICAL SKILLS -->
-    <section id="skills">
-
-      <h2>Technical Skills</h2>
-
-      <div>
-
-        <span class="tag">Java</span>
-        <span class="tag">Spring Boot</span>
-        <span class="tag">Spring Data JPA</span>
-        <span class="tag">Hibernate</span>
-        <span class="tag">SQL</span>
-        <span class="tag">MySQL</span>
-        <span class="tag">HTML</span>
-        <span class="tag">CSS</span>
-        <span class="tag">JavaScript</span>
-        <span class="tag">Python</span>
-        <span class="tag">C</span>
-        <span class="tag">C++</span>
-        <span class="tag">Git</span>
-        <span class="tag">GitHub</span>
-        <span class="tag">Maven</span>
-        <span class="tag">REST APIs</span>
-
-      </div>
-
-      <h2>HR Skills</h2>
-
-      <div>
-
-        <span class="tag">Talent Acquisition</span>
-        <span class="tag">Recruitment</span>
-        <span class="tag">Candidate Sourcing</span>
-        <span class="tag">Resume Screening</span>
-        <span class="tag">Interview Coordination</span>
-        <span class="tag">HR Operations</span>
-        <span class="tag">Onboarding Support</span>
-        <span class="tag">Employee Relations</span>
-        <span class="tag">MS Excel</span>
-
-      </div>
-
-      <h2>Soft Skills</h2>
-
-      <div>
-
-        <span class="tag">Communication</span>
-        <span class="tag">Teamwork</span>
-        <span class="tag">Time Management</span>
-        <span class="tag">Problem Solving</span>
-        <span class="tag">Quick Learner</span>
-        <span class="tag">Adaptability</span>
-
-      </div>
-
-    </section>
-
-
-    <!-- EDUCATION -->
-    <section id="education">
-
-      <h2>Education</h2>
-
-      <div class="card">
-
-        <strong>MBA – Human Resource Management</strong>
-
-        <p class="muted">
-          Marri Laxman Reddy Institute of Technology &
-          Management, Hyderabad
-        </p>
-
-        <p>2024–2026 | Completed</p>
-
-      </div>
-
-      <div class="card">
-
-        <strong>B.Sc – Mathematics, Physics and Computer Science</strong>
-
-        <p class="muted">
-          Nishitha Degree College, Nizamabad
-        </p>
-
-        <p>2021–2024</p>
-
-      </div>
-
-      <div class="card">
-
-        <strong>Intermediate – MPC</strong>
-
-        <p class="muted">
-          Ushodaya Mahila Junior College, Bodhan
-        </p>
-
-        <p>2019–2021</p>
-
-      </div>
-
-      <div class="card">
-
-        <strong>SSC</strong>
-
-        <p class="muted">
-          Matru Sri High School, Bodhan
-        </p>
-
-        <p>2019</p>
-
-      </div>
-
-    </section>
-
-
-    <!-- PROFESSIONAL TRAINING -->
-    <section id="training">
-
-      <h2>Professional Training</h2>
-
-      <div class="card">
-
-        <h3>Java Full Stack Development Training</h3>
-
-        <p class="muted">
-          Codegnan | Completed
-        </p>
-
+      <!-- ABOUT SECTION -->
+      <section id="about">
+        <h2>Career Objective</h2>
         <p>
-          Completed Java Full Stack Development training
-          covering Java programming, web development,
-          database concepts and application development.
+          MBA graduate in Human Resource Management with a B.Sc in Mathematics,
+          Physics and Computer Science. Experienced in HR recruitment activities,
+          candidate sourcing, resume screening, interview coordination and
+          onboarding support. Also completed Java Full Stack Development training
+          from Codegnan with knowledge of Java, SQL, Spring Boot and web
+          development fundamentals. Seeking opportunities in HR Recruitment,
+          HR Operations, Java Development or Associate Software Engineering
+          where I can apply my skills and grow professionally.
         </p>
+      </section>
 
+      <!-- WORK EXPERIENCE -->
+      <section id="experience">
+        <h2>Work Experience</h2>
+
+        <div class="card">
+          <h3>HR Recruitment Intern</h3>
+          <p class="muted">Se7en Tech IT Solutions, Hyderabad</p>
+          <p class="muted">Internship</p>
+
+          <ul>
+            <li>Sourced candidates through LinkedIn and online recruitment platforms based on job requirements.</li>
+            <li>Screened resumes, shortlisted candidates and communicated recruitment updates.</li>
+            <li>Coordinated interview schedules and followed up with candidates.</li>
+            <li>Maintained recruitment records and candidate information.</li>
+          </ul>
+
+          <div>
+            <span class="tag">HR Recruitment</span>
+            <span class="tag">Resume Screening</span>
+            <span class="tag">Candidate Sourcing</span>
+            <span class="tag">Interview Coordination</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>HR Recruiter</h3>
+          <p class="muted">Arise Software Solution, Hyderabad</p>
+          <p class="muted">July 2026 – Present</p>
+
+          <ul>
+            <li>Manage recruitment activities for multiple roles and hiring requirements.</li>
+            <li>Source and screen candidates through LinkedIn, job portals and other recruitment channels.</li>
+            <li>Communicate role details, eligibility, salary, location, interview schedules and process updates.</li>
+            <li>Coordinate interviews, follow up with candidates and track applications, selections and joining status.</li>
+            <li>Maintain candidate databases and recruitment trackers using Microsoft Excel.</li>
+            <li>Support onboarding, document collection and verification, and preparation of offer letters, call letters and interview documents.</li>
+          </ul>
+
+          <div>
+            <span class="tag">HR Recruitment</span>
+            <span class="tag">Talent Acquisition</span>
+            <span class="tag">Candidate Sourcing</span>
+            <span class="tag">Resume Screening</span>
+            <span class="tag">LinkedIn</span>
+            <span class="tag">MS Excel</span>
+            <span class="tag">Onboarding</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="grid">
+          <div class="card">
+            <h3>Student Management System</h3>
+            <p class="muted">
+              Developed a Java-based Student Management System to organize and
+              manage student information. This project demonstrates backend
+              application development and database integration.
+            </p>
+
+            <div>
+              <span class="tag">Java 17</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Spring Data JPA</span>
+              <span class="tag">Hibernate</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Maven</span>
+            </div>
+
+            <p>
+              <a href="https://github.com/javvajisucharitha/StudentMgmt"
+                 target="_blank" rel="noopener noreferrer">View Code</a>
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Paytm Clone</h3>
+            <p class="muted">
+              A payment gateway UI clone inspired by Paytm. Features include
+              homepage, recharge and payment interface modules, and responsive design.
+            </p>
+
+            <div>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+
+            <p>
+              <a href="https://lnkd.in/eGnJFDPn"
+                 target="_blank" rel="noopener noreferrer">View Code</a>
+              ·
+              <a href="https://lnkd.in/euZJwh49"
+                 target="_blank" rel="noopener noreferrer">Live Demo</a>
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>PickedFresh Clone</h3>
+            <p class="muted">
+              A responsive e-commerce web application inspired by PickedFresh.
+              Includes a homepage, product listings and shopping cart layout.
+            </p>
+
+            <div>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+
+            <p>
+              <a href="https://lnkd.in/e_kV-yTs"
+                 target="_blank" rel="noopener noreferrer">Live Demo</a>
+              ·
+              <a href="https://github.com/javvajisucharitha/Flipkart-Clone"
+                 target="_blank" rel="noopener noreferrer">View Code</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills">
+        <h2>Technical Skills</h2>
         <div>
-          <span class="tag">Core Java</span>
+          <span class="tag">Java</span>
+          <span class="tag">Spring Boot</span>
+          <span class="tag">Spring Data JPA</span>
+          <span class="tag">Hibernate</span>
           <span class="tag">SQL</span>
+          <span class="tag">MySQL</span>
           <span class="tag">HTML</span>
           <span class="tag">CSS</span>
           <span class="tag">JavaScript</span>
-          <span class="tag">Spring Boot</span>
+          <span class="tag">Python</span>
+          <span class="tag">C</span>
+          <span class="tag">C++</span>
+          <span class="tag">Git</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">Maven</span>
+          <span class="tag">REST APIs</span>
         </div>
 
-      </div>
+        <h2>HR Skills</h2>
+        <div>
+          <span class="tag">Talent Acquisition</span>
+          <span class="tag">Recruitment</span>
+          <span class="tag">Candidate Sourcing</span>
+          <span class="tag">Resume Screening</span>
+          <span class="tag">Interview Coordination</span>
+          <span class="tag">HR Operations</span>
+          <span class="tag">Onboarding Support</span>
+          <span class="tag">Employee Relations</span>
+          <span class="tag">MS Excel</span>
+        </div>
 
-    </section>
+        <h2>Soft Skills</h2>
+        <div>
+          <span class="tag">Communication</span>
+          <span class="tag">Teamwork</span>
+          <span class="tag">Time Management</span>
+          <span class="tag">Problem Solving</span>
+          <span class="tag">Quick Learner</span>
+          <span class="tag">Adaptability</span>
+        </div>
+      </section>
 
+      <!-- EDUCATION -->
+      <section id="education">
+        <h2>Education</h2>
 
-    <!-- CERTIFICATIONS -->
-    <section id="certifications">
+        <div class="card">
+          <strong>MBA – Human Resource Management</strong>
+          <p class="muted">
+            Marri Laxman Reddy Institute of Technology &amp; Management, Hyderabad
+          </p>
+          <p>2024–2026 | Completed</p>
+        </div>
 
-      <h2>Certifications</h2>
+        <div class="card">
+          <strong>B.Sc – Mathematics, Physics and Computer Science</strong>
+          <p class="muted">Nishitha Degree College, Nizamabad</p>
+          <p>2021–2024</p>
+        </div>
 
-      <ul>
+        <div class="card">
+          <strong>Intermediate – MPC</strong>
+          <p class="muted">Ushodaya Mahila Junior College, Bodhan</p>
+          <p>2019–2021</p>
+        </div>
 
-        <li>
-          TCS iON Career Edge – Young Professional (2024)
-        </li>
+        <div class="card">
+          <strong>SSC</strong>
+          <p class="muted">Matru Sri High School, Bodhan</p>
+          <p>2019</p>
+        </div>
+      </section>
 
-        <li>
-          Software Engineering Job Simulation –
-          Accenture (Forage) (2025)
-        </li>
+      <!-- PROFESSIONAL TRAINING -->
+      <section id="training">
+        <h2>Professional Training</h2>
 
-        <li>
-          Microsoft Excel – Master of Project Academy (2024)
-        </li>
+        <div class="card">
+          <h3>Java Full Stack Development Training</h3>
+          <p class="muted">Codegnan | Completed</p>
+          <p>
+            Completed Java Full Stack Development training covering Java
+            programming, web development, database concepts and application development.
+          </p>
 
-        <li>
-          Employability Skills Program –
-          Mahindra Pride Classroom (2023–24)
-        </li>
+          <div>
+            <span class="tag">Core Java</span>
+            <span class="tag">SQL</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Spring Boot</span>
+          </div>
+        </div>
+      </section>
 
-        <li>
-          Financial Modelling Project – Infosys Springboard
-        </li>
+      <!-- CERTIFICATIONS -->
+      <section id="certifications">
+        <h2>Certifications</h2>
+        <ul>
+          <li>TCS iON Career Edge – Young Professional (2024)</li>
+          <li>Software Engineering Job Simulation – Accenture (Forage) (2025)</li>
+          <li>Microsoft Excel – Master of Project Academy (2024)</li>
+          <li>Employability Skills Program – Mahindra Pride Classroom (2023–24)</li>
+          <li>Financial Modelling Project – Infosys Springboard</li>
+          <li>Green Skills Training – 1M1B Green Skills Academy (2024)</li>
+        </ul>
+      </section>
 
-        <li>
-          Green Skills Training –
-          1M1B Green Skills Academy (2024)
-        </li>
+      <!-- WORKSHOPS AND ACHIEVEMENTS -->
+      <section id="activities">
+        <h2>Workshops &amp; Achievements</h2>
 
-      </ul>
+        <p>
+          <strong>Workshops &amp; Webinars:</strong>
+          Data Science with Python, Career Guidance (IIT Hyderabad),
+          TECH MINDSPARC, Career Jumpstart, PepsiCo Sales Star,
+          Energy Literacy Campaign and Joviality of Mathematics.
+        </p>
 
-    </section>
+        <p>
+          <strong>Achievements:</strong>
+          Mandala Art Published in College Magazine; Participant in
+          Vanspire Management Fest (2025), Data Structures &amp; Algorithms –
+          Codequezt, National Financial Literacy Quiz (2024).
+        </p>
+      </section>
 
+      <!-- LANGUAGES -->
+      <section id="languages">
+        <h2>Languages</h2>
+        <div>
+          <span class="tag">English (Fluent)</span>
+          <span class="tag">Telugu (Native)</span>
+          <span class="tag">Hindi (Proficient)</span>
+        </div>
+      </section>
 
-    <!-- WORKSHOPS AND ACHIEVEMENTS -->
-    <section id="activities">
+      <!-- CONTACT -->
+      <section id="contact">
+        <h2>Contact Me</h2>
 
-      <h2>Workshops & Achievements</h2>
+        <p>
+          Email:
+          <a href="mailto:sucharithajavvaji@gmail.com">
+            sucharithajavvaji@gmail.com
+          </a>
+        </p>
 
-      <p>
-        <strong>Workshops & Webinars:</strong>
-        Data Science with Python, Career Guidance
-        (IIT Hyderabad), TECH MINDSPARC, Career Jumpstart,
-        PepsiCo Sales Star, Energy Literacy Campaign
-        and Joviality of Mathematics.
-      </p>
+        <p>Phone: +91 62816 65214</p>
+        <p>Location: Hyderabad, Telangana</p>
 
-      <p>
-        <strong>Achievements:</strong>
-        Mandala Art Published in College Magazine;
-        Participant in Vanspire Management Fest (2025),
-        Data Structures & Algorithms – Codequezt,
-        National Financial Literacy Quiz (2024).
-      </p>
+        <p>
+          LinkedIn:
+          <a href="https://www.linkedin.com/in/javvaji-sucharitha-4576a6310"
+             target="_blank" rel="noopener noreferrer">javvaji-sucharitha</a>
+        </p>
 
-    </section>
+        <p>
+          GitHub:
+          <a href="https://github.com/javvajisucharitha"
+             target="_blank" rel="noopener noreferrer">
+            github.com/javvajisucharitha
+          </a>
+        </p>
+      </section>
+    </main>
 
+    <!-- FOOTER -->
+    <footer>
+      © <span id="y"></span> Javvaji Sucharitha. All Rights Reserved.
+    </footer>
+  </div>
 
-    <!-- LANGUAGES -->
-    <section id="languages">
+  <script>
+    // Automatically update the footer year.
+    document.getElementById("y").textContent = new Date().getFullYear();
 
-      <h2>Languages</h2>
+    // Typing animation for professional roles.
+    const typingElement = document.getElementById("typing-text");
+    const roles = [
+      "HR Recruiter",
+      "MBA HR Graduate",
+      "Java Full Stack Developer"
+    ];
 
-      <div>
+    let roleIndex = 0;
+    let characterIndex = roles[0].length;
+    let deleting = true;
 
-        <span class="tag">English (Fluent)</span>
-        <span class="tag">Telugu (Native)</span>
-        <span class="tag">Hindi (Proficient)</span>
+    function typeRole() {
+      const currentRole = roles[roleIndex];
 
-      </div>
+      if (deleting) {
+        characterIndex--;
+        typingElement.textContent = currentRole.slice(0, characterIndex);
 
-    </section>
+        if (characterIndex <= 0) {
+          deleting = false;
+          roleIndex = (roleIndex + 1) % roles.length;
+          setTimeout(typeRole, 350);
+          return;
+        }
+        setTimeout(typeRole, 45);
+      } else {
+        const nextRole = roles[roleIndex];
+        characterIndex++;
+        typingElement.textContent = nextRole.slice(0, characterIndex);
 
+        if (characterIndex >= nextRole.length) {
+          deleting = true;
+          setTimeout(typeRole, 1500);
+          return;
+        }
+        setTimeout(typeRole, 85);
+      }
+    }
 
-    <!-- CONTACT -->
-    <section id="contact">
+    setTimeout(typeRole, 1500);
 
-      <h2>Contact Me</h2>
+    // Scroll reveal animation.
+    const revealTargets = document.querySelectorAll(
+      "main section, .card, footer"
+    );
 
-      <p>
-        Email:
-        <a href="mailto:sucharithajavvaji@gmail.com">
-          sucharithajavvaji@gmail.com
-        </a>
-      </p>
+    revealTargets.forEach((element) => element.classList.add("reveal"));
 
-      <p>
-        Phone: +91 62816 65214
-      </p>
+    if ("IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
 
-      <p>
-        Location: Hyderabad, Telangana
-      </p>
-
-      <p>
-        LinkedIn:
-        <a href="https://www.linkedin.com/in/javvaji-sucharitha-4576a6310"
-           target="_blank" rel="noopener noreferrer">
-          javvaji-sucharitha
-        </a>
-      </p>
-
-      <p>
-        GitHub:
-        <a href="https://github.com/javvajisucharitha"
-           target="_blank" rel="noopener noreferrer">
-          github.com/javvajisucharitha
-        </a>
-      </p>
-
-    </section>
-
-  </main>
-
-
-  <!-- FOOTER -->
-  <footer>
-    © <span id="y"></span> Javvaji Sucharitha.
-    All Rights Reserved.
-  </footer>
-
-</div>
-
-<script>
-  document.getElementById("y").textContent =
-    new Date().getFullYear();
-</script>
-
+      revealTargets.forEach((element) => revealObserver.observe(element));
+    } else {
+      revealTargets.forEach((element) => element.classList.add("is-visible"));
+    }
+  </script>
 </body>
 </html>
