@@ -1,1 +1,115 @@
+    .btn {
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 18px rgba(34, 211, 238, 0.28);
+    }
+
+    .card h3 { margin-top: 0; }
+
+    .card ul { padding-left: 20px; }
+
+    .card li { margin-bottom: 8px; }
+
+    .tag {
+      font-size: 12px;
+      padding: 6px 10px;
+      background: #0b1220;
+      border: 1px solid #1f2937;
+      border-radius: 999px;
+      margin: 4px;
+      display: inline-block;
+    }
+
+    .profile-img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 3px solid var(--accent);
+      object-fit: cover;
+      box-shadow: 0 0 0 7px rgba(34, 211, 238, 0.08),
+                  0 0 28px rgba(34, 211, 238, 0.42);
+      animation: profileGlow 3s ease-in-out infinite alternate;
+      transition: transform 0.35s ease;
+    }
+
+    .profile-img:hover { transform: scale(1.05); }
+
+    @keyframes profileGlow {
+      from {
+        box-shadow: 0 0 0 5px rgba(34, 211, 238, 0.06),
+                    0 0 18px rgba(34, 211, 238, 0.25);
+      }
+      to {
+        box-shadow: 0 0 0 9px rgba(34, 211, 238, 0.12),
+                    0 0 34px rgba(34, 211, 238, 0.52);
+      }
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.75s ease, transform 0.75s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .typing-cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1em;
+      margin-left: 4px;
+      vertical-align: -2px;
+      background: var(--accent);
+      animation: cursorBlink 0.8s steps(2, start) infinite;
+    }
+
+    @keyframes cursorBlink {
+      to { visibility: hidden; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    footer {
+      margin: 48px 0 24px;
+      font-size: 14px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        position: static;
+        align-items: flex-start;
+      }
+
+      nav { gap: 10px; }
+
+      .hero {
+        text-align: center;
+        justify-content: center;
+      }
+
+      .hero-content { min-width: 100%; }
+    }
 
